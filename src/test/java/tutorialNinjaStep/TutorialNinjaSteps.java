@@ -3,7 +3,7 @@ package tutorialNinjaStep;
 import org.openqa.selenium.WebDriver;
 import org.testng.Assert;
 
-import driverFactory.DriverFactoryClass;
+import driverFactory.RemoteWebDriverClass;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
 import io.cucumber.java.en.When;
@@ -13,13 +13,13 @@ import pages.MackBookProducPage;
 public class TutorialNinjaSteps 
 {
 	WebDriver driver;
-	HomePage home = new HomePage(DriverFactoryClass.getDriver());
-	MackBookProducPage mac =new MackBookProducPage(DriverFactoryClass.getDriver());
+	HomePage home = new HomePage(RemoteWebDriverClass.getDriver());
+	MackBookProducPage mac =new MackBookProducPage(RemoteWebDriverClass.getDriver());
 	@Given("The user should be on the Tutorial Ninja Home Page")
 	public void the_user_should_be_on_the_tutorial_ninja_home_page() 
 	{
-	    driver=DriverFactoryClass.getDriver();
-	    driver.get("https://tutorialsninja.com/demo/");
+	    driver=RemoteWebDriverClass.getDriver();
+		driver.get("https://tutorialsninja.com/demo/");
 	}
 	
 	@Then("the title of webPage should contains the text {string}")

@@ -5,7 +5,7 @@ import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions
 (
-		features= {"src\\test\\resources\\TutorialsNinja.feature"},
+		features= {"classpath:TutorialsNinja.feature"},
 		glue= {"tutorialNinjaStep","hooks"},
 		plugin= {"pretty","html:target/cucumber/cucumber-reports.html","json:target/cucumber/cucumber-reports1.json"},
 		//plugin= {"pretty","html:target/cucumber/cucumber-reports.html","json:target/cucumber/cucumber-reports1.json"},
